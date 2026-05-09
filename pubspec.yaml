@@ -1,0 +1,48 @@
+name: findloop
+description: A community-powered lost and found Flutter app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase - core requirements
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  firebase_database: ^12.3.0
+  firebase_messaging: ^16.2.0
+  firebase_storage: ^13.3.0
+  cloud_firestore: ^6.3.0
+
+  # Maps & Location (GP)
+  google_maps_flutter: ^2.5.3
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  # UI components
+  flutter_rating_bar: ^4.0.1        # Star rating (A3, GP)
+  cached_network_image: ^3.3.1      # Efficient image loading
+  image_picker: ^1.2.2              # Photo picker for reports
+
+  # Communication (GP)
+  url_launcher: ^6.2.5              # SMS + Email
+
+  # Utilities
+  intl: ^0.20.2                     # Date formatting
+  uuid: ^4.3.3                      # Generate unique IDs
+  awesome_notifications: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
